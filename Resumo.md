@@ -31,3 +31,6 @@ Deletar
 
 biblioteca
 
+<p style="color: #99582a;">src/app/styles/color.ts</p>
+
+referência de estilo de toda aplicação

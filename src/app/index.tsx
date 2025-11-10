@@ -1,4 +1,5 @@
 import {Text, View, StyleSheet} from "react-native";
+import {colors} from "../styles/color"
 
 
 export default function Index(){
@@ -26,17 +27,17 @@ const styles = StyleSheet.create({
         //alinha da esqueda para direita/lado
         // column é de cima para baixo
         // -reverse inverte
-        flexDirection: "row"
+        // flexDirection: "row"
     },
 
     title: {
         fontSize: 45,
-        color: "#99582a",
+        color: colors.violet[50],
     },
 
     para: {
         fontWeight: "bold",
-        color: "#457b9d",
+        color: colors.orange[25],
         fontSize: 25,
     }
 })
