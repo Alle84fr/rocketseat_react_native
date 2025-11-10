@@ -22,7 +22,11 @@ const styles = StyleSheet.create({
         //centraliza vertical
         justifyContent: "center",
         //centraliza horizontal
-        alignItems: "center"
+        alignItems: "center",
+        //alinha da esqueda para direita/lado
+        // column é de cima para baixo
+        // -reverse inverte
+        flexDirection: "row"
     },
 
     title: {
