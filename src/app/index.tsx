@@ -1,4 +1,4 @@
-import {Text, View} from "react-native";
+import {Text, View, StyleSheet} from "react-native";
 
 
 export default function Index(){
@@ -6,9 +6,9 @@ export default function Index(){
     {/*Apenas um único retorno sempre */}
 
     return (
-        <View>
-            <Text style={{color: "#ffafcc", fontWeight:"bold"}}>Saluton Cominkanto</Text>
-            <Text style={{fontSize:45}}>Aless</Text>
+        <View style={styles.container}>
+            <Text style={styles.title}>Saluton Cominkanto</Text>
+            <Text style={styles.para}>Aless</Text>
         </View>
     )
 }
@@ -16,7 +16,23 @@ export default function Index(){
 //para fazer regras de estilização
 
 const styles = StyleSheet.create({
+    container: {
+        //colocando flex de 1 pega referência de toda tela, se tira a referência é dos elementos
+        flex: 1,
+        //centraliza vertical
+        justifyContent: "center",
+        //centraliza horizontal
+        alignItems: "center"
+    },
+
     title: {
         fontSize: 45,
+        color: "#99582a",
+    },
+
+    para: {
+        fontWeight: "bold",
+        color: "#457b9d",
+        fontSize: 25,
     }
 })
