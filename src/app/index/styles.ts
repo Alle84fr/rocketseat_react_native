@@ -21,12 +21,12 @@ export const styless = StyleSheet.create({
 
     title: {
         fontSize: 45,
-        color: colors.violet[50],
+        color: colors.green[25],
     },
 
     para: {
         fontWeight: "bold",
-        color: colors.orange[25],
+        color: colors.violet[25],
         fontSize: 25,
     }
 })
