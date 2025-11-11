@@ -34,3 +34,11 @@ biblioteca
 <p style="color: #99582a;">src/app/styles/color.ts</p>
 
 referência de estilo de toda aplicação
+
+<p style="color: #780000;">tsconfig.json</p>
+
+encurtar imports
+
+definir path
+
+ao por @/ aparece os files e floders do src

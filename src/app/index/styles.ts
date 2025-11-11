@@ -2,7 +2,7 @@
 
 import {View,StyleSheet} from "react-native";
 // ../ é voltando uma pasta, ../ outra pasta
-import {colors} from "../../styles/color"
+import {colors} from "@/styles/color"
 
 //agora tem de exportar para outro file
 export const styless = StyleSheet.create({
