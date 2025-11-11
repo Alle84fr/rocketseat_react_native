@@ -7,7 +7,8 @@ import {styless} from "./styles"
  site: https://icons.expo.fyi/Index - mostra icones e bibliotecas*/
 import {MaterialIcons} from "@expo/vector-icons"
 import {colors} from "@/styles/color"
-
+// o componete não é default, então é chamado de outra forma, é chamada de importação nomeada, pega o nome da criação do componete
+import { Category } from "@/components/category/index_com" 
 
 export default function Index(){
 
@@ -26,6 +27,8 @@ export default function Index(){
                 </TouchableOpacity>
 
             </View>
+
+            <Category/>
 
         </View>
     )
